@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29",
+  "note": "清风工具箱云端影视源清单：改 JSON 即可增删源；条目按 added 日期倒序展示；脚本下载后按 sha256 校验内容，不依赖版本号判定更新。",
+  "sources": [
+    {
+      "id": "kishuto-yfusion1",
+      "name": "Kishuto 九源融合版（影探4K·终极融合）",
+      "version": "20261129.yfusion1",
+      "date": "2026-11-29",
+      "added": "2026-12-29",
+      "runtime": "python",
+      "author": "Kishuto",
+      "license": "未声明（仅作个人测试）",
+      "script": "sources/kishuto-yfusion1-20261129.py",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-video-sources/main/sources/kishuto-yfusion1-20261129.py",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-video-sources@main/sources/kishuto-yfusion1-20261129.py"
+      ],
+      "sha256": "cf7410c34d83c1cd09c4385a858a61656fda5e3cf0d00aa0008dc3488b890e5f",
+      "size": 876612,
+      "recommended": true,
+      "sourceTags": [
+        "影探",
+        "小山",
+        "咕噜",
+        "橘汁",
+        "四源4K",
+        "河豚",
+        "片帝",
+        "未来4K",
+        "找剧"
+      ],
+      "note": "2026-11-29 融合版：9 个一级源 + 画质分档 + 10bit/假4K 换线 + 首片体检 + 换源抢答。默认源最全，推荐优先使用。"
+    },
+    {
+      "id": "kishuto-kish4",
+      "name": "Kishuto 九源精简稳定版",
+      "version": "20261122.kish4",
+      "date": "2026-11-22",
+      "added": "2026-12-29",
+      "runtime": "python",
+      "author": "Kishuto",
+      "license": "未声明（仅作个人测试）",
+      "script": "sources/kishuto-kish4-20261122.py",
+      "urls": [
+        "https://raw.githubusercontent.com/qingfengOfficial/qingfeng-video-sources/main/sources/kishuto-kish4-20261122.py",
+        "https://cdn.jsdelivr.net/gh/qingfengOfficial/qingfeng-video-sources@main/sources/kishuto-kish4-20261122.py"
+      ],
+      "sha256": "72888555764a1b2e93793d384d45ccdddf2f84c849a0c0f8d0472c8b3d4780e4",
+      "size": 690236,
+      "recommended": false,
+      "sourceTags": [
+        "影探",
+        "小山",
+        "咕噜",
+        "橘汁",
+        "四源4K",
+        "河豚",
+        "片帝",
+        "未来4K",
+        "找剧"
+      ],
+      "note": "2026-11-22 精简稳定版：同样 9 个源，逻辑更轻，适合作为融合版异常时的备用脚本。"
+    }
+  ]
+}
