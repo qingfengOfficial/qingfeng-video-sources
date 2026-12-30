@@ -5,6 +5,7 @@
 - `video-sources.json`：云端清单。应用进入视频模块/接口管理时读取，按 `added` 日期倒序列出，可实时刷新。
 - `sources/*.py`：可直接被清风工具箱 Python 运行时加载的 TVBox Spider 脚本。
 - 更新判定按清单声明的 `sha256` 与脚本实际内容哈希比较，不依赖版本号。
+- `video-sources.json.sig`：清单的分离签名（ECDSA P-256 / SHA256withECDSA，与云端音源同一把内置公钥）；应用对远端清单 fail-closed 验签，验不过就回退内置兜底清单。修改清单后需重新签名：`openssl dgst -sha256 -sign <私钥> -out sig.raw video-sources.json && base64 -w 64 sig.raw > video-sources.json.sig`。
 
 当前收录：
 
